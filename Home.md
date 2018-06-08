@@ -8,23 +8,25 @@ I'll try to explain all the points, methods, params, args that the code contains
 ### MapBoxGL
 The main page of the site is a map on the background for displaying data on that map. This map os using MapBox Libraries for showing the markers, for LonLat the objects, for projecting and unprojecting those LonLat to Pixels and vice versa.
 
-**HTML**
+**JS**
 
 `<script src="https://api.mapbox.com/mapbox.js/v3.1.1/mapbox.js"></script>`
 
-`
+```
 var map = new mapboxgl.Map({
      container: 'map',
      style: CONF.mapa.mapbox.style,
      center: start,
      zoom: 5
 });
-`
+```
+
+**HTML**
 
 The **'map'** name described in **'container'** inside the instance of the MapBox is the **id of the map's div** on the HTML.
 
-`
+```
 <div id='map'></div>
-`
+```
 
 ### jQuery
