@@ -24,9 +24,7 @@ var map = new mapboxgl.Map({
 The **'map'** name described in **'container'** inside the instance of the MapBox is the **id of the map's div** on the HTML.
 
 `
-> <body>
-> 	<div id='map'></div>
-> </body>
+<div id='map'></div>
 `
 
 **HTML**
