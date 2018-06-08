@@ -27,15 +27,4 @@ The **'map'** name described in **'container'** inside the instance of the MapBo
 <div id='map'></div>
 `
 
-**HTML**
-
-`
-var map = new mapboxgl.Map({
-     container: 'map',
-     style: CONF.mapa.mapbox.style,
-     center: start,
-     zoom: 5
-});
-`
-
 ### jQuery
